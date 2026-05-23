@@ -1,19 +1,59 @@
-# :earth_americas: GDP dashboard template
+# Fixway — Sito web enterprise
 
-A simple Streamlit app showing the GDP of different countries in the world.
+Sito web istituzionale completo per **Fixway**, software enterprise per la gestione strutturata dei reclami autostradali.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+## Stack tecnologico
 
-### How to run it on your own machine
+- **Next.js 14** (App Router)
+- **TypeScript**
+- **Tailwind CSS** con design system personalizzato
+- **Framer Motion** per animazioni
+- **Lucide React** per icone
+- **react-hook-form + Zod** per form con validazione
 
-1. Install the requirements
+## Installazione
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+```bash
+npm install
+```
 
-2. Run the app
+## Avvio in sviluppo
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+```bash
+npm run dev
+```
+
+Il sito sarà disponibile su [http://localhost:3000](http://localhost:3000)
+
+## Build di produzione
+
+```bash
+npm run build
+npm run start
+```
+
+## Struttura pagine
+
+| Rotta | Descrizione |
+|-------|-------------|
+| `/` | Home — Hero, feature grid, workflow, compliance preview |
+| `/prodotto` | Il Prodotto — Pilastri, architettura, profili utente, ciclo di vita |
+| `/funzionalita` | Funzionalità — 7 moduli con sidebar sticky e scroll-spy |
+| `/sicurezza` | Sicurezza & Compliance — GDPR, audit trail, infrastruttura |
+| `/documentazione` | Documentazione — Ricerca, categorie, changelog |
+| `/formazione` | Formazione — Percorsi, catalogo corsi, webinar, FAQ |
+| `/contatti` | Contatti — Form demo, supporto tecnico, informazioni aziendali |
+
+## Design system
+
+I token di colore, tipografia e spaziatura sono configurati in `tailwind.config.ts`.
+
+Colori principali:
+- `primary`: `#1E3A5F` — Blu profondo
+- `secondary`: `#0F4C5C` — Verde petrolio
+- `accent`: `#F4A261` — Arancione segnaletico
+- `surface`: `#F2F4F7` — Grigio chiaro
+
+Font:
+- **Inter** — Font principale per UI e testi
+- **IBM Plex Mono** — Per dati tecnici, codici pratica, timestamp
