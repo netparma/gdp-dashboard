@@ -1,5 +1,10 @@
 .streamlit/secrets.toml
 
+# Next.js
+.next/
+out/
+node_modules/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
